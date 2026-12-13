@@ -1,0 +1,55 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Polígono Corredor UPChiapas — Copoya",
+        "description": "Zona de estudio sur importada desde GeoJSON"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -93.155,
+              16.618
+            ],
+            [
+              -93.065,
+              16.618
+            ],
+            [
+              -93.065,
+              16.725
+            ],
+            [
+              -93.155,
+              16.725
+            ],
+            [
+              -93.155,
+              16.618
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Estación Móvil Copoya Sur",
+        "elevation_msnm": 890.0,
+        "category": "monitoreo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.122,
+          16.682,
+          890.0
+        ]
+      }
+    }
+  ]
+}

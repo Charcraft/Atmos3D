@@ -1,0 +1,25 @@
+# Python / Backend
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.db
+*.sqlite3
+.pytest_cache/
+backend/.env
+.env
+
+# Frontend / Node
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+*.log
+
+# Videos pesados (alojados en Google Drive)
+videos/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

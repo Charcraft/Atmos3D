@@ -1,0 +1,71 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+:root {
+  --surface-canvas: #f6f8fa;
+  --surface-panel: #ffffff;
+  --border-hairline: #dce4ed;
+  --ink-primary: #0f2942;
+  --ink-secondary: #475569;
+  --accent-teal: #0e7490;
+  --accent-navy: #0f2942;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--surface-canvas);
+  color: var(--ink-primary);
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Leaflet overrides para claridad cartográfica */
+.leaflet-container {
+  font-family: var(--font-sans);
+  background: #eaf0f6;
+  z-index: 1;
+}
+
+.station-pin-badge {
+  background: #ffffff;
+  border: 2.5px solid #0f2942;
+  border-radius: 9999px;
+  box-shadow: 0 3px 10px rgba(15, 41, 66, 0.28);
+  color: #0f2942;
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  padding: 2px 7px;
+}
+
+.hotspot-pulse {
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 0 4px rgba(220, 38, 38, 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

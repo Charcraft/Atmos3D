@@ -1,0 +1,8 @@
+﻿station_code,pollutant,value,unit,measured_at,notes
+EST-TGZ-01,PM2.5,54.2,ug/m3,2026-11-29T19:00:00Z,Carga demostrativa
+EST-TGZ-02,PM2.5,72.8,ug/m3,2026-11-29T19:00:00Z,Pico industrial
+EST-TGZ-04,PM10,118.5,ug/m3,2026-11-29T19:00:00Z,Tráfico libramiento
+EST-TGZ-03,NO2,94.0,ug/m3,2026-11-29T19:00:00Z,Hora pico vespertina
+EST-CHI-08,SO2,41.3,ug/m3,2026-11-29T19:00:00Z,Corredor oriente
+EST-TGZ-01,CO,6.4,ppm,2026-11-29T19:00:00Z,Centro urbano
+EST-UPC-10,O3,112.0,ug/m3,2026-11-29T19:00:00Z,Radiación vespertina
